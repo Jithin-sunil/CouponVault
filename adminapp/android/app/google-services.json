@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550788137304",
+    "project_id": "shoppsst",
+    "storage_bucket": "shoppsst.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550788137304:android:683887e3e0e8fda9fbe52d",
+        "android_client_info": {
+          "package_name": "com.example.shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgIu6pZBCn9ylrzyiLzC1HFoRK2ZeXuI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
